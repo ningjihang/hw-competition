@@ -1,0 +1,4 @@
+本地验证结果（mode=compare, 小区数=736）
+naive_yesterday: score=0.649541, rows=16457/17664, mape=0.339619
+all_features: score=0.608905, rows=16457/17664, mape=0.434328
+no_weather: score=0.608905, rows=16457/17664, mape=0.434328

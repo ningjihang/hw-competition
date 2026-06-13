@@ -1,0 +1,8 @@
+train_device=cuda
+infer_device=cpu
+seed=42
+epochs=7
+train_windows=11686
+test_windows=367
+output_rows=8808
+warning=official_python_runtime_allows_only_numpy_so_this_torch_script_is_local_only

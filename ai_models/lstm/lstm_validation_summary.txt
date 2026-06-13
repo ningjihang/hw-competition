@@ -1,0 +1,4 @@
+device=cuda
+cells=736, train_windows=10950, valid_windows=736
+naive_yesterday: score=0.649541, rows=16457/17664, mape=0.339619
+lstm_seq2seq: score=0.756654, rows=16457/17664, mape=0.248350

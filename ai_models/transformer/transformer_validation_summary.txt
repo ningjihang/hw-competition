@@ -1,0 +1,5 @@
+device=cuda
+cells=736, train_windows=10950, valid_windows=736
+model_dim=96, heads=4, encoder_layers=2, decoder_layers=1
+naive_yesterday: score=0.649541, rows=16457/17664, mape=0.339619
+transformer_seq2seq: score=0.761196, rows=16457/17664, mape=0.246588
